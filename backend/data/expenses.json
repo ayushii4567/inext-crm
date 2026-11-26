@@ -1,0 +1,34 @@
+[
+  {
+    "id": "EXP-000001",
+    "employeeId": "EMP-000006",
+    "employeeName": "Aman Verma",
+    "category": "Software & Cloud",
+    "amount": 4500,
+    "description": "AWS Staging Server & S3 Storage (Nov 2026)",
+    "date": "2026-11-05",
+    "projectId": "PROJ-000001",
+    "clientId": "CLI-000001",
+    "receipt": null,
+    "status": "approved",
+    "createdBy": "USR-000006",
+    "createdAt": "2026-11-05T14:00:00.000Z",
+    "updatedAt": "2026-11-06T10:00:00.000Z"
+  },
+  {
+    "id": "EXP-000002",
+    "employeeId": "EMP-000003",
+    "employeeName": "Priya Singh",
+    "category": "Travel & Client Meeting",
+    "amount": 1850,
+    "description": "Client lunch & cab fare for Vanguard discovery meeting",
+    "date": "2026-11-23",
+    "projectId": null,
+    "clientId": null,
+    "receipt": null,
+    "status": "pending",
+    "createdBy": "USR-000003",
+    "createdAt": "2026-11-23T18:00:00.000Z",
+    "updatedAt": "2026-11-23T18:00:00.000Z"
+  }
+]

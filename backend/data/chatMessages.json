@@ -1,0 +1,66 @@
+[
+  {
+    "id": "MSG-000001",
+    "groupId": "GRP-000001",
+    "senderId": "EMP-000001",
+    "senderName": "Super Admin",
+    "senderPhoto": null,
+    "message": "Welcome to the team workspace! Please keep your daily checklists updated by 6:30 PM.",
+    "messageType": "text",
+    "parentMessageId": null,
+    "fileUrl": null,
+    "fileName": null,
+    "createdAt": "2026-11-23T09:30:00.000Z",
+    "updatedAt": "2026-11-23T09:30:00.000Z"
+  },
+  {
+    "id": "MSG-000002",
+    "groupId": "GRP-000003",
+    "senderId": "EMP-000002",
+    "senderName": "Rahul Sharma",
+    "senderPhoto": null,
+    "message": "Morning squad! How is the Nexus KYC upload endpoint looking?",
+    "messageType": "text",
+    "parentMessageId": null,
+    "fileUrl": null,
+    "fileName": null,
+    "createdAt": "2026-11-25T09:45:00.000Z",
+    "updatedAt": "2026-11-25T09:45:00.000Z"
+  },
+  {
+    "id": "MSG-000003",
+    "groupId": "GRP-000003",
+    "senderId": "EMP-000006",
+    "senderName": "Aman Verma",
+    "senderPhoto": null,
+    "message": "Almost done — wrapping up file size & mime checks now, will push to staging by 4 PM.",
+    "messageType": "text",
+    "parentMessageId": "MSG-000002",
+    "fileUrl": null,
+    "fileName": null,
+    "createdAt": "2026-11-25T10:10:00.000Z",
+    "updatedAt": "2026-11-25T10:10:00.000Z"
+  },
+  {
+    "id": "MSG-000004",
+    "conversationId": "DM-000001",
+    "senderId": "EMP-000002",
+    "senderName": "Rahul Sharma",
+    "senderPhoto": null,
+    "message": "Hey Aman, please share the staging link once deployed.",
+    "messageType": "text",
+    "createdAt": "2026-11-24T17:00:00.000Z",
+    "updatedAt": "2026-11-24T17:00:00.000Z"
+  },
+  {
+    "id": "MSG-000005",
+    "conversationId": "DM-000001",
+    "senderId": "EMP-000006",
+    "senderName": "Aman Verma",
+    "senderPhoto": null,
+    "message": "Sure thing, will ping you right after the build passes.",
+    "messageType": "text",
+    "createdAt": "2026-11-24T17:05:00.000Z",
+    "updatedAt": "2026-11-24T17:05:00.000Z"
+  }
+]

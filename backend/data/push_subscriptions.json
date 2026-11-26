@@ -1,0 +1,16 @@
+[
+  {
+    "id": "SUB-000001",
+    "userId": "USR-000001",
+    "subscription": {
+      "endpoint": "https://fcm.googleapis.com/fcm/send/sample-demo-endpoint-001",
+      "keys": {
+        "p256dh": "BNcRdreALRFXTkOOUHK1EtK2wtaz5Ry4YfYCA_0QTpQtUbVlUls0VJXg7A8u-Ts1XbjhazAkj7I99e8QcYP7Dk",
+        "auth": "tBHItJI5svbpez7KI4CCXg"
+      }
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/130.0.0.0",
+    "createdAt": "2026-11-01T10:00:00.000Z",
+    "updatedAt": "2026-11-01T10:00:00.000Z"
+  }
+]

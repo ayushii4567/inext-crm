@@ -1,0 +1,45 @@
+[
+  {
+    "id": "CND-000001",
+    "jobId": "JOB-000001",
+    "name": "Kabir Saxena",
+    "email": "kabir.saxena@example.com",
+    "phone": "+91-9812345678",
+    "experience": "3 years",
+    "currentCompany": "PixelCraft Systems",
+    "expectedSalary": "₹8.5 LPA",
+    "noticePeriod": "30 days",
+    "stage": "interview",
+    "rating": 4,
+    "notes": "Strong React & system design fundamentals.",
+    "resumeUrl": "",
+    "interviewNotes": [
+      {
+        "date": "2026-11-24T11:00:00.000Z",
+        "by": "Rahul Sharma",
+        "stage": "interview",
+        "note": "Cleared technical round 1 with good API design answers."
+      }
+    ],
+    "createdAt": "2026-11-14T10:00:00.000Z",
+    "updatedAt": "2026-11-24T11:00:00.000Z"
+  },
+  {
+    "id": "CND-000002",
+    "jobId": "JOB-000002",
+    "name": "Riya Chatterjee",
+    "email": "riya.chatterjee@example.com",
+    "phone": "+91-9823456789",
+    "experience": "2 years",
+    "currentCompany": "GrowthHive Media",
+    "expectedSalary": "₹5.5 LPA",
+    "noticePeriod": "15 days",
+    "stage": "screening",
+    "rating": 4,
+    "notes": "Managed ₹10L+/mo D2C ad spend.",
+    "resumeUrl": "",
+    "interviewNotes": [],
+    "createdAt": "2026-11-19T14:00:00.000Z",
+    "updatedAt": "2026-11-19T14:00:00.000Z"
+  }
+]

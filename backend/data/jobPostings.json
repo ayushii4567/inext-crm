@@ -1,0 +1,48 @@
+[
+  {
+    "id": "JOB-000001",
+    "title": "Full-Stack React & Node.js Developer",
+    "department": "Web Development",
+    "location": "Indore / Hybrid",
+    "type": "full_time",
+    "openings": 2,
+    "experience": "2-4 years",
+    "salaryRange": "₹6 LPA - ₹10 LPA",
+    "description": "Build scalable SaaS dashboards and client portals.",
+    "requirements": "Strong proficiency in React, Node.js, REST APIs, and Tailwind CSS.",
+    "skills": [
+      "React",
+      "Node.js",
+      "Tailwind CSS",
+      "PostgreSQL"
+    ],
+    "status": "active",
+    "postedBy": "Neha Kapoor",
+    "postedById": "USR-000004",
+    "createdAt": "2026-11-05T10:00:00.000Z",
+    "updatedAt": "2026-11-05T10:00:00.000Z"
+  },
+  {
+    "id": "JOB-000002",
+    "title": "Performance Marketing Executive",
+    "department": "Performance Marketing",
+    "location": "Indore HQ",
+    "type": "full_time",
+    "openings": 1,
+    "experience": "1-3 years",
+    "salaryRange": "₹4 LPA - ₹6.5 LPA",
+    "description": "Manage Meta and Google Ads campaigns for D2C and B2B clients.",
+    "requirements": "Hands-on experience with ROAS optimization and GA4.",
+    "skills": [
+      "Meta Ads",
+      "Google Ads",
+      "GA4",
+      "Conversion Tracking"
+    ],
+    "status": "active",
+    "postedBy": "Neha Kapoor",
+    "postedById": "USR-000004",
+    "createdAt": "2026-11-12T10:00:00.000Z",
+    "updatedAt": "2026-11-12T10:00:00.000Z"
+  }
+]

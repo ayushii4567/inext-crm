@@ -1,0 +1,83 @@
+[
+  {
+    "id": "USR-000001",
+    "name": "Super Admin",
+    "email": "admin@rigionitsolutions.in",
+    "passwordHash": "$2b$10$HE7Ej7B7QY7UVHkQcXxyuOcv7O6FtTALSFweK9/EUWF.4evSI3H06",
+    "role": "super_admin",
+    "isActive": true,
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "USR-000002",
+    "name": "Rahul Sharma",
+    "email": "manager@rigionitsolutions.in",
+    "passwordHash": "$2b$10$uMpvpPLPkHZF0U/2Y0e5YusHd07FArEarEG//K8fXk50XWe8e7tEe",
+    "role": "project_manager",
+    "isActive": true,
+    "createdAt": "2026-01-15T09:00:00.000Z",
+    "updatedAt": "2026-01-15T09:00:00.000Z"
+  },
+  {
+    "id": "USR-000003",
+    "name": "Priya Singh",
+    "email": "bd@rigionitsolutions.in",
+    "passwordHash": "$2b$10$vufXoOF9K6RocOZ3tEtqpOzQ4hi5omHoci03a2sPSQPPBvVnEZzoC",
+    "role": "bd_executive",
+    "isActive": true,
+    "createdAt": "2026-02-01T09:00:00.000Z",
+    "updatedAt": "2026-02-01T09:00:00.000Z"
+  },
+  {
+    "id": "USR-000004",
+    "name": "Neha Kapoor",
+    "email": "hr@rigionitsolutions.in",
+    "passwordHash": "$2b$10$355R7QSE0WXOeHGdrBhG7uo4ovKaf5IHBsp2nQ7HMhepidCKVfneO",
+    "role": "hr",
+    "isActive": true,
+    "createdAt": "2026-02-10T09:00:00.000Z",
+    "updatedAt": "2026-02-10T09:00:00.000Z"
+  },
+  {
+    "id": "USR-000005",
+    "name": "Arjun Mehta",
+    "email": "finance@rigionitsolutions.in",
+    "passwordHash": "$2b$10$E1Ww7Hl7gPrxx.jKXF.cN.eZ7CSDV9XVoIuyS31QOhFyLKkgVYuq.",
+    "role": "finance",
+    "isActive": true,
+    "createdAt": "2026-02-15T09:00:00.000Z",
+    "updatedAt": "2026-02-15T09:00:00.000Z"
+  },
+  {
+    "id": "USR-000006",
+    "name": "Aman Verma",
+    "email": "aman.verma@rigionitsolutions.in",
+    "passwordHash": "$2b$10$KKAYfcGjk7yxPQh1Cz9V.uy0LiYCgfypuC8KA5KatwezLRTx6EYKW",
+    "role": "team_member",
+    "isActive": true,
+    "createdAt": "2026-03-01T09:00:00.000Z",
+    "updatedAt": "2026-03-01T09:00:00.000Z"
+  },
+  {
+    "id": "USR-000007",
+    "name": "Sneha Joshi",
+    "email": "sneha.joshi@rigionitsolutions.in",
+    "passwordHash": "$2b$10$KKAYfcGjk7yxPQh1Cz9V.uy0LiYCgfypuC8KA5KatwezLRTx6EYKW",
+    "role": "team_member",
+    "isActive": true,
+    "createdAt": "2026-03-10T09:00:00.000Z",
+    "updatedAt": "2026-03-10T09:00:00.000Z"
+  },
+  {
+    "id": "USR-000008",
+    "name": "Vikram Malhotra",
+    "email": "vikram@nexuspayments.example.com",
+    "passwordHash": "$2b$10$SMc.YLHpyvKVk7yZbzLZWe86kfj1jxqNTxURGnWCEYvaahUU.PJfW",
+    "role": "client",
+    "clientId": "CLI-000001",
+    "isActive": true,
+    "createdAt": "2026-04-01T09:00:00.000Z",
+    "updatedAt": "2026-04-01T09:00:00.000Z"
+  }
+]

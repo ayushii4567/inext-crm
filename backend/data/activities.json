@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ACT-000001",
+    "leadId": "LEAD-000001",
+    "type": "call",
+    "description": "Discovery call completed with Karan Bedi regarding fleet portal scope.",
+    "performedBy": "USR-000003",
+    "performedByName": "Priya Singh",
+    "createdAt": "2026-11-12T11:00:00.000Z",
+    "updatedAt": "2026-11-12T11:00:00.000Z"
+  },
+  {
+    "id": "ACT-000002",
+    "leadId": "LEAD-000001",
+    "type": "email",
+    "description": "Sent detailed proposal PROP-000001 with timeline and milestones.",
+    "performedBy": "USR-000003",
+    "performedByName": "Priya Singh",
+    "createdAt": "2026-11-24T14:00:00.000Z",
+    "updatedAt": "2026-11-24T14:00:00.000Z"
+  },
+  {
+    "id": "ACT-000003",
+    "clientId": "CLI-000001",
+    "type": "meeting",
+    "description": "Monthly QBR review with Vikram Malhotra — approved Q4 ad budget.",
+    "performedBy": "USR-000002",
+    "performedByName": "Rahul Sharma",
+    "createdAt": "2026-11-23T16:00:00.000Z",
+    "updatedAt": "2026-11-23T16:00:00.000Z"
+  },
+  {
+    "leadId": "LEAD-000004",
+    "type": "note",
+    "description": "Lead automatically captured from Facebook (Ref: test-facebook-1795609996749).",
+    "performedBy": "SYSTEM",
+    "performedByName": "Facebook Integration",
+    "id": "ACT-000004",
+    "createdAt": "2026-11-25T12:33:16.756Z",
+    "updatedAt": "2026-11-25T12:33:16.756Z"
+  },
+  {
+    "leadId": "LEAD-000005",
+    "type": "note",
+    "description": "Lead automatically captured from Facebook (Ref: test-facebook-1795610013944).",
+    "performedBy": "SYSTEM",
+    "performedByName": "Facebook Integration",
+    "id": "ACT-000005",
+    "createdAt": "2026-11-25T12:33:33.949Z",
+    "updatedAt": "2026-11-25T12:33:33.949Z"
+  },
+  {
+    "leadId": "LEAD-000006",
+    "type": "note",
+    "description": "Lead automatically captured from Instagram (Ref: test-instagram-1795610015699).",
+    "performedBy": "SYSTEM",
+    "performedByName": "Instagram Integration",
+    "id": "ACT-000006",
+    "createdAt": "2026-11-25T12:33:35.704Z",
+    "updatedAt": "2026-11-25T12:33:35.704Z"
+  },
+  {
+    "leadId": "LEAD-000007",
+    "type": "note",
+    "description": "Lead automatically captured from Justdial (Ref: test-justdial-1795610016809).",
+    "performedBy": "SYSTEM",
+    "performedByName": "Justdial Integration",
+    "id": "ACT-000007",
+    "createdAt": "2026-11-25T12:33:36.814Z",
+    "updatedAt": "2026-11-25T12:33:36.814Z"
+  }
+]

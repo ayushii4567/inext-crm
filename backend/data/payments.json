@@ -1,0 +1,30 @@
+[
+  {
+    "id": "PAY-000001",
+    "invoiceId": "INV-000001",
+    "clientId": "CLI-000001",
+    "clientName": "Nexus Payments Ltd",
+    "amount": 177000,
+    "method": "NEFT",
+    "reference": "NEFT-20261022-8891",
+    "notes": "Full settlement for INV-000001",
+    "paidAt": "2026-10-22T11:00:00.000Z",
+    "recordedBy": "USR-000005",
+    "createdAt": "2026-10-22T11:00:00.000Z",
+    "updatedAt": "2026-10-22T11:00:00.000Z"
+  },
+  {
+    "id": "PAY-000002",
+    "invoiceId": "INV-000002",
+    "clientId": "CLI-000002",
+    "clientName": "Zenith EdTech Learning",
+    "amount": 15000,
+    "method": "UPI",
+    "reference": "UPI-20261110-4412",
+    "notes": "First installment",
+    "paidAt": "2026-11-10T12:00:00.000Z",
+    "recordedBy": "USR-000005",
+    "createdAt": "2026-11-10T12:00:00.000Z",
+    "updatedAt": "2026-11-10T12:00:00.000Z"
+  }
+]

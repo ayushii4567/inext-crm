@@ -1,0 +1,91 @@
+[
+  {
+    "id": "PROJ-000001",
+    "name": "Nexus Merchant Onboarding Portal",
+    "clientId": "CLI-000001",
+    "clientName": "Nexus Payments Ltd",
+    "serviceType": "Web Development",
+    "managerId": "EMP-000002",
+    "managerName": "Rahul Sharma",
+    "teamMembers": [
+      "EMP-000002",
+      "EMP-000006"
+    ],
+    "startDate": "2026-10-01",
+    "endDate": "2026-12-20",
+    "budget": 350000,
+    "revenue": 350000,
+    "description": "Self-serve merchant KYC and onboarding dashboard.",
+    "status": "in_progress",
+    "health": "green",
+    "milestones": [
+      {
+        "title": "UI/UX Sign-off",
+        "dueDate": "2026-10-20",
+        "status": "completed"
+      },
+      {
+        "title": "API Integration",
+        "dueDate": "2026-11-30",
+        "status": "in_progress"
+      }
+    ],
+    "createdBy": "USR-000001",
+    "createdAt": "2026-10-01T09:00:00.000Z",
+    "updatedAt": "2026-11-24T18:00:00.000Z"
+  },
+  {
+    "id": "PROJ-000002",
+    "name": "Zenith Organic Traffic Growth",
+    "clientId": "CLI-000002",
+    "clientName": "Zenith EdTech Learning",
+    "serviceType": "SEO",
+    "managerId": "EMP-000002",
+    "managerName": "Rahul Sharma",
+    "teamMembers": [
+      "EMP-000002",
+      "EMP-000007"
+    ],
+    "startDate": "2026-09-15",
+    "endDate": "2027-03-15",
+    "budget": 180000,
+    "revenue": 180000,
+    "description": "Technical SEO and high-intent blog funnel.",
+    "status": "in_progress",
+    "health": "green",
+    "milestones": [
+      {
+        "title": "Technical Audit",
+        "dueDate": "2026-10-05",
+        "status": "completed"
+      }
+    ],
+    "createdBy": "USR-000002",
+    "createdAt": "2026-09-15T09:00:00.000Z",
+    "updatedAt": "2026-11-23T12:00:00.000Z"
+  },
+  {
+    "id": "PROJ-000003",
+    "name": "Aura Organics Shopify 2.0 Revamp",
+    "clientId": "CLI-000003",
+    "clientName": "Aura Organics Store",
+    "serviceType": "Shopify",
+    "managerId": "EMP-000002",
+    "managerName": "Rahul Sharma",
+    "teamMembers": [
+      "EMP-000006",
+      "EMP-000007"
+    ],
+    "startDate": "2026-11-01",
+    "endDate": "2026-12-15",
+    "budget": 140000,
+    "revenue": 140000,
+    "description": "Custom Shopify theme + Meta pixel conversion API setup.",
+    "status": "in_progress",
+    "health": "amber",
+    "milestones": [],
+    "createdBy": "USR-000002",
+    "createdAt": "2026-11-01T09:00:00.000Z",
+    "updatedAt": "2026-11-25T09:00:00.000Z"
+  }
+]

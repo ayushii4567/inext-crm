@@ -1,0 +1,35 @@
+[
+  {
+    "id": "GRP-000001",
+    "name": "General",
+    "description": "General company announcements and updates",
+    "type": "announcement",
+    "status": "active",
+    "createdBy": "EMP-000001",
+    "createdByName": "Super Admin",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "GRP-000002",
+    "name": "Management",
+    "description": "Leadership & project planning discussions",
+    "type": "department",
+    "status": "active",
+    "createdBy": "EMP-000001",
+    "createdByName": "Super Admin",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "GRP-000003",
+    "name": "Web & Growth Squad",
+    "description": "Daily standups and delivery sync",
+    "type": "custom",
+    "status": "active",
+    "createdBy": "EMP-000002",
+    "createdByName": "Rahul Sharma",
+    "createdAt": "2026-10-01T09:00:00.000Z",
+    "updatedAt": "2026-10-01T09:00:00.000Z"
+  }
+]

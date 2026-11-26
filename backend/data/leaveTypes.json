@@ -1,0 +1,42 @@
+[
+  {
+    "id": "LTP-000001",
+    "name": "Casual Leave",
+    "code": "CL",
+    "quotaDays": 12,
+    "isPaid": true,
+    "description": "For personal errands and short breaks",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "LTP-000002",
+    "name": "Sick Leave",
+    "code": "SL",
+    "quotaDays": 8,
+    "isPaid": true,
+    "description": "For medical recovery and health appointments",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "LTP-000003",
+    "name": "Earned Leave",
+    "code": "EL",
+    "quotaDays": 15,
+    "isPaid": true,
+    "description": "Planned annual vacation leave",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "LTP-000004",
+    "name": "Loss of Pay",
+    "code": "LOP",
+    "quotaDays": 0,
+    "isPaid": false,
+    "description": "Unpaid leave when paid quota is exhausted",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  }
+]

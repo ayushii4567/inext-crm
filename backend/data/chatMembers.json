@@ -1,0 +1,94 @@
+[
+  {
+    "id": "CMEM-000001",
+    "groupId": "GRP-000001",
+    "employeeId": "EMP-000001",
+    "role": "admin",
+    "joinedAt": "2026-01-01T09:00:00.000Z",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-11-25T13:47:20.267Z",
+    "lastReadAt": "2026-11-25T13:47:20.267Z"
+  },
+  {
+    "id": "CMEM-000002",
+    "groupId": "GRP-000001",
+    "employeeId": "EMP-000002",
+    "role": "member",
+    "joinedAt": "2026-01-15T09:00:00.000Z",
+    "createdAt": "2026-01-15T09:00:00.000Z",
+    "updatedAt": "2026-01-15T09:00:00.000Z"
+  },
+  {
+    "id": "CMEM-000003",
+    "groupId": "GRP-000001",
+    "employeeId": "EMP-000003",
+    "role": "member",
+    "joinedAt": "2026-02-01T09:00:00.000Z",
+    "createdAt": "2026-02-01T09:00:00.000Z",
+    "updatedAt": "2026-02-01T09:00:00.000Z"
+  },
+  {
+    "id": "CMEM-000004",
+    "groupId": "GRP-000001",
+    "employeeId": "EMP-000006",
+    "role": "member",
+    "joinedAt": "2026-03-01T09:00:00.000Z",
+    "createdAt": "2026-03-01T09:00:00.000Z",
+    "updatedAt": "2026-03-01T09:00:00.000Z"
+  },
+  {
+    "id": "CMEM-000005",
+    "groupId": "GRP-000001",
+    "employeeId": "EMP-000007",
+    "role": "member",
+    "joinedAt": "2026-03-10T09:00:00.000Z",
+    "createdAt": "2026-03-10T09:00:00.000Z",
+    "updatedAt": "2026-03-10T09:00:00.000Z"
+  },
+  {
+    "id": "CMEM-000006",
+    "groupId": "GRP-000002",
+    "employeeId": "EMP-000001",
+    "role": "admin",
+    "joinedAt": "2026-01-01T09:00:00.000Z",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-11-25T13:41:55.097Z",
+    "lastReadAt": "2026-11-25T13:41:55.097Z"
+  },
+  {
+    "id": "CMEM-000007",
+    "groupId": "GRP-000002",
+    "employeeId": "EMP-000002",
+    "role": "admin",
+    "joinedAt": "2026-01-15T09:00:00.000Z",
+    "createdAt": "2026-01-15T09:00:00.000Z",
+    "updatedAt": "2026-01-15T09:00:00.000Z"
+  },
+  {
+    "id": "CMEM-000008",
+    "groupId": "GRP-000003",
+    "employeeId": "EMP-000002",
+    "role": "admin",
+    "joinedAt": "2026-10-01T09:00:00.000Z",
+    "createdAt": "2026-10-01T09:00:00.000Z",
+    "updatedAt": "2026-10-01T09:00:00.000Z"
+  },
+  {
+    "id": "CMEM-000009",
+    "groupId": "GRP-000003",
+    "employeeId": "EMP-000006",
+    "role": "member",
+    "joinedAt": "2026-10-01T09:00:00.000Z",
+    "createdAt": "2026-10-01T09:00:00.000Z",
+    "updatedAt": "2026-10-01T09:00:00.000Z"
+  },
+  {
+    "id": "CMEM-000010",
+    "groupId": "GRP-000003",
+    "employeeId": "EMP-000007",
+    "role": "member",
+    "joinedAt": "2026-10-01T09:00:00.000Z",
+    "createdAt": "2026-10-01T09:00:00.000Z",
+    "updatedAt": "2026-10-01T09:00:00.000Z"
+  }
+]

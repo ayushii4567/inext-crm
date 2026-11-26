@@ -1,0 +1,74 @@
+[
+  {
+    "id": "INV-000001",
+    "clientId": "CLI-000001",
+    "clientName": "Nexus Payments Ltd",
+    "projectId": "PROJ-000001",
+    "items": [
+      {
+        "description": "Milestone 1 - UI/UX & Architecture",
+        "quantity": 1,
+        "rate": 150000
+      }
+    ],
+    "subtotal": 150000,
+    "gstRate": 18,
+    "gstAmount": 27000,
+    "total": 177000,
+    "paidAmount": 177000,
+    "status": "paid",
+    "dueDate": "2026-10-25",
+    "notes": "Paid via NEFT",
+    "createdBy": "USR-000005",
+    "createdAt": "2026-10-15T10:00:00.000Z",
+    "updatedAt": "2026-10-22T11:00:00.000Z"
+  },
+  {
+    "id": "INV-000002",
+    "clientId": "CLI-000002",
+    "clientName": "Zenith EdTech Learning",
+    "projectId": "PROJ-000002",
+    "items": [
+      {
+        "description": "Monthly SEO Retainer - November 2026",
+        "quantity": 1,
+        "rate": 30000
+      }
+    ],
+    "subtotal": 30000,
+    "gstRate": 18,
+    "gstAmount": 5400,
+    "total": 35400,
+    "paidAmount": 15000,
+    "status": "partial",
+    "dueDate": "2026-11-30",
+    "notes": "Partial advance received",
+    "createdBy": "USR-000005",
+    "createdAt": "2026-11-01T10:00:00.000Z",
+    "updatedAt": "2026-11-10T12:00:00.000Z"
+  },
+  {
+    "id": "INV-000003",
+    "clientId": "CLI-000003",
+    "clientName": "Aura Organics Store",
+    "projectId": "PROJ-000003",
+    "items": [
+      {
+        "description": "Shopify 2.0 Theme & CAPI Setup",
+        "quantity": 1,
+        "rate": 70000
+      }
+    ],
+    "subtotal": 70000,
+    "gstRate": 18,
+    "gstAmount": 12600,
+    "total": 82600,
+    "paidAmount": 0,
+    "status": "pending",
+    "dueDate": "2026-12-05",
+    "notes": "50% project commencement invoice",
+    "createdBy": "USR-000005",
+    "createdAt": "2026-11-15T10:00:00.000Z",
+    "updatedAt": "2026-11-15T10:00:00.000Z"
+  }
+]

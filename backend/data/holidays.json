@@ -1,0 +1,42 @@
+[
+  {
+    "id": "HOL-000001",
+    "title": "Republic Day",
+    "date": "2026-01-26",
+    "description": "National Holiday",
+    "type": "public",
+    "createdBy": "USR-000001",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "HOL-000002",
+    "title": "Independence Day",
+    "date": "2026-08-15",
+    "description": "National Holiday",
+    "type": "public",
+    "createdBy": "USR-000001",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "HOL-000003",
+    "title": "Diwali Break",
+    "date": "2026-11-08",
+    "description": "Festival of Lights",
+    "type": "company",
+    "createdBy": "USR-000001",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "HOL-000004",
+    "title": "Christmas Day",
+    "date": "2026-12-25",
+    "description": "Year-end holiday",
+    "type": "public",
+    "createdBy": "USR-000001",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  }
+]

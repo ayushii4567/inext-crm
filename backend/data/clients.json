@@ -1,0 +1,86 @@
+[
+  {
+    "id": "CLI-000001",
+    "name": "Vikram Malhotra",
+    "companyName": "Nexus Payments Ltd",
+    "contactPersons": [
+      {
+        "name": "Vikram Malhotra",
+        "email": "vikram@nexuspayments.example.com",
+        "phone": "+91-9811223344",
+        "designation": "VP Growth"
+      }
+    ],
+    "email": "vikram@nexuspayments.example.com",
+    "phone": "+91-9811223344",
+    "website": "https://nexuspayments.example.com",
+    "industry": "Fintech & Banking",
+    "address": "402 Cyber Hub, DLF Phase 2, Gurugram",
+    "gstInfo": "06AABCN1234F1Z1",
+    "services": [
+      "Web Development",
+      "Performance Marketing"
+    ],
+    "accountManager": "EMP-000002",
+    "status": "active",
+    "createdBy": "USR-000001",
+    "createdAt": "2026-04-01T10:00:00.000Z",
+    "updatedAt": "2026-10-01T10:00:00.000Z"
+  },
+  {
+    "id": "CLI-000002",
+    "name": "Meera Nair",
+    "companyName": "Zenith EdTech Learning",
+    "contactPersons": [
+      {
+        "name": "Meera Nair",
+        "email": "meera@zenithedtech.example.com",
+        "phone": "+91-9844556677",
+        "designation": "Founder"
+      }
+    ],
+    "email": "meera@zenithedtech.example.com",
+    "phone": "+91-9844556677",
+    "website": "https://zenithedtech.example.com",
+    "industry": "EdTech",
+    "address": "15 Financial District, Hyderabad",
+    "gstInfo": "36AABCZ3456J1Z4",
+    "services": [
+      "SEO",
+      "Social Media"
+    ],
+    "accountManager": "EMP-000002",
+    "status": "active",
+    "createdBy": "USR-000003",
+    "createdAt": "2026-05-12T10:00:00.000Z",
+    "updatedAt": "2026-10-15T10:00:00.000Z"
+  },
+  {
+    "id": "CLI-000003",
+    "name": "Rohan Desai",
+    "companyName": "Aura Organics Store",
+    "contactPersons": [
+      {
+        "name": "Rohan Desai",
+        "email": "rohan@auraorganics.example.com",
+        "phone": "+91-9822334455",
+        "designation": "Director"
+      }
+    ],
+    "email": "rohan@auraorganics.example.com",
+    "phone": "+91-9822334455",
+    "website": "https://auraorganics.example.com",
+    "industry": "D2C E-Commerce",
+    "address": "22 Koregaon Park, Pune",
+    "gstInfo": "27AABCA9876K1Z2",
+    "services": [
+      "Shopify",
+      "Performance Marketing"
+    ],
+    "accountManager": "EMP-000007",
+    "status": "active",
+    "createdBy": "USR-000003",
+    "createdAt": "2026-07-20T10:00:00.000Z",
+    "updatedAt": "2026-11-01T10:00:00.000Z"
+  }
+]

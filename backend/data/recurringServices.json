@@ -1,0 +1,30 @@
+[
+  {
+    "id": "REC-000001",
+    "clientId": "CLI-000002",
+    "clientName": "Zenith EdTech Learning",
+    "serviceName": "Monthly SEO & Content Retainer",
+    "amount": 30000,
+    "billingCycle": "monthly",
+    "nextBillingDate": "2026-12-01",
+    "status": "active",
+    "autoInvoice": true,
+    "createdBy": "USR-000005",
+    "createdAt": "2026-09-15T10:00:00.000Z",
+    "updatedAt": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "id": "REC-000002",
+    "clientId": "CLI-000003",
+    "clientName": "Aura Organics Store",
+    "serviceName": "Performance Marketing Management",
+    "amount": 25000,
+    "billingCycle": "monthly",
+    "nextBillingDate": "2026-12-01",
+    "status": "active",
+    "autoInvoice": true,
+    "createdBy": "USR-000005",
+    "createdAt": "2026-11-01T10:00:00.000Z",
+    "updatedAt": "2026-11-01T10:00:00.000Z"
+  }
+]

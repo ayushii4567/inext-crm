@@ -1,0 +1,135 @@
+[
+  {
+    "id": "ATT-000001",
+    "employeeId": "EMP-000002",
+    "employeeName": "Rahul Sharma",
+    "date": "2026-11-25",
+    "loginTime": "09:55",
+    "logoutTime": null,
+    "status": "present",
+    "breakDuration": 15,
+    "workingHours": 6.5,
+    "breaks": [
+      {
+        "start": "13:30",
+        "end": "13:45",
+        "duration": 15
+      }
+    ],
+    "createdAt": "2026-11-25T04:25:00.000Z",
+    "updatedAt": "2026-11-25T08:15:00.000Z"
+  },
+  {
+    "id": "ATT-000002",
+    "employeeId": "EMP-000003",
+    "employeeName": "Priya Singh",
+    "date": "2026-11-25",
+    "loginTime": "10:05",
+    "logoutTime": null,
+    "status": "present",
+    "breakDuration": 0,
+    "workingHours": 6,
+    "breaks": [],
+    "createdAt": "2026-11-25T04:35:00.000Z",
+    "updatedAt": "2026-11-25T04:35:00.000Z"
+  },
+  {
+    "id": "ATT-000003",
+    "employeeId": "EMP-000006",
+    "employeeName": "Aman Verma",
+    "date": "2026-11-25",
+    "loginTime": "10:35",
+    "logoutTime": null,
+    "status": "late",
+    "breakDuration": 20,
+    "workingHours": 5.5,
+    "breaks": [
+      {
+        "start": "14:00",
+        "end": "14:20",
+        "duration": 20
+      }
+    ],
+    "createdAt": "2026-11-25T05:05:00.000Z",
+    "updatedAt": "2026-11-25T08:50:00.000Z"
+  },
+  {
+    "id": "ATT-000004",
+    "employeeId": "EMP-000007",
+    "employeeName": "Sneha Joshi",
+    "date": "2026-11-25",
+    "loginTime": null,
+    "logoutTime": null,
+    "status": "on_leave",
+    "leaveType": "Casual Leave",
+    "leaveId": "LVE-000001",
+    "breakDuration": 0,
+    "workingHours": 0,
+    "breaks": [],
+    "notes": "Approved Leave (Casual Leave): Family function",
+    "createdAt": "2026-11-24T10:00:00.000Z",
+    "updatedAt": "2026-11-24T10:00:00.000Z"
+  },
+  {
+    "id": "ATT-000005",
+    "employeeId": "EMP-000002",
+    "employeeName": "Rahul Sharma",
+    "date": "2026-11-24",
+    "loginTime": "09:50",
+    "logoutTime": "19:05",
+    "status": "present",
+    "breakDuration": 30,
+    "workingHours": 8.75,
+    "overtime": 0.75,
+    "breaks": [
+      {
+        "start": "13:15",
+        "end": "13:45",
+        "duration": 30
+      }
+    ],
+    "createdAt": "2026-11-24T04:20:00.000Z",
+    "updatedAt": "2026-11-24T13:35:00.000Z"
+  },
+  {
+    "id": "ATT-000006",
+    "employeeId": "EMP-000006",
+    "employeeName": "Aman Verma",
+    "date": "2026-11-24",
+    "loginTime": "10:02",
+    "logoutTime": "19:15",
+    "status": "present",
+    "breakDuration": 30,
+    "workingHours": 8.72,
+    "overtime": 0.72,
+    "breaks": [
+      {
+        "start": "13:30",
+        "end": "14:00",
+        "duration": 30
+      }
+    ],
+    "createdAt": "2026-11-24T04:32:00.000Z",
+    "updatedAt": "2026-11-24T13:45:00.000Z"
+  },
+  {
+    "employeeId": "EMP-000001",
+    "employeeName": "Super Admin",
+    "date": "2026-11-26",
+    "loginTime": "2026-11-26T10:34:36.087Z",
+    "status": "late",
+    "breakDuration": 4,
+    "workingHours": 0.01,
+    "breaks": [
+      {
+        "start": "2026-11-26T10:34:39.493Z",
+        "end": "2026-11-26T10:38:59.878Z"
+      }
+    ],
+    "id": "ATT-000007",
+    "createdAt": "2026-11-26T10:34:36.089Z",
+    "updatedAt": "2026-11-26T10:39:01.010Z",
+    "logoutTime": "2026-11-26T10:39:01.009Z",
+    "overtime": 0
+  }
+]

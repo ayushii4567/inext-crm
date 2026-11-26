@@ -1,0 +1,42 @@
+[
+  {
+    "id": "LVE-000001",
+    "employeeId": "EMP-000007",
+    "employeeName": "Sneha Joshi",
+    "type": "CL",
+    "leaveType": "CL",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-25",
+    "halfDay": false,
+    "isHalfDay": false,
+    "halfDayType": null,
+    "days": 1,
+    "daysCount": 1,
+    "reason": "Family function",
+    "status": "approved",
+    "reviewedBy": "USR-000004",
+    "reviewedByName": "Neha Kapoor",
+    "appliedAt": "2026-11-23T11:00:00.000Z",
+    "createdAt": "2026-11-23T11:00:00.000Z",
+    "updatedAt": "2026-11-24T10:00:00.000Z"
+  },
+  {
+    "id": "LVE-000002",
+    "employeeId": "EMP-000006",
+    "employeeName": "Aman Verma",
+    "type": "EL",
+    "leaveType": "EL",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-04",
+    "halfDay": false,
+    "isHalfDay": false,
+    "halfDayType": null,
+    "days": 3,
+    "daysCount": 3,
+    "reason": "Outstation wedding",
+    "status": "pending",
+    "appliedAt": "2026-11-24T15:30:00.000Z",
+    "createdAt": "2026-11-24T15:30:00.000Z",
+    "updatedAt": "2026-11-24T15:30:00.000Z"
+  }
+]

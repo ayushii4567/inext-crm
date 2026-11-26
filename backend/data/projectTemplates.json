@@ -1,0 +1,31 @@
+[
+  {
+    "id": "TMPL-000001",
+    "name": "Full-Stack Web Application",
+    "serviceType": "Web Development",
+    "tasks": [
+      "Requirements & Wireframes",
+      "UI/UX Design System",
+      "Backend API Architecture",
+      "Frontend Implementation",
+      "QA & UAT Testing",
+      "Production Deployment"
+    ],
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "TMPL-000002",
+    "name": "SEO & Growth Retainer",
+    "serviceType": "SEO",
+    "tasks": [
+      "Technical Site Audit",
+      "Keyword Research & Mapping",
+      "On-Page Optimization",
+      "Content Calendar Execution",
+      "Monthly Analytics Report"
+    ],
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  }
+]

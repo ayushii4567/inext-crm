@@ -1,0 +1,11 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve -s dist -l 5173",
+    "start": "npx --yes serve -s dist -l 5173",
+    "preview": "npx --yes serve -s dist -l 5173",
+    "build": "echo 'Frontend is already built in dist/'"
+  }
+}

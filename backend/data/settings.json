@@ -1,0 +1,43 @@
+[
+  {
+    "id": "SETTINGS",
+    "companyName": "Rigion IT Solution",
+    "agencyName": "Rigion IT Solution",
+    "tagline": "Software & Digital Growth Agency",
+    "companyEmail": "info@rigionitsolutions.in",
+    "email": "info@rigionitsolutions.in",
+    "companyPhone": "+91-9876543200",
+    "phone": "+91-9876543200",
+    "address": "405 Tech Park, Vijay Nagar, Indore, Madhya Pradesh 452010",
+    "gstin": "23AABCR1234F1Z5",
+    "timezone": "Asia/Kolkata",
+    "currency": "INR",
+    "gstRate": 18,
+    "defaultTaxRate": 18,
+    "workingHoursPerDay": 8,
+    "halfDayHours": 4,
+    "workStartTime": "10:00",
+    "workEndTime": "19:00",
+    "gracePeriodMins": 15,
+    "lateLoginThresholdMinutes": 30,
+    "defaultInvoiceDueDays": 7,
+    "bankName": "HDFC Bank",
+    "bankAccount": "50200012345678",
+    "bankIfsc": "HDFC0001234",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-11-25T12:33:53.532Z",
+    "smtpHost": "smtp.gmail.com",
+    "smtpPort": 587,
+    "smtpUser": "notifications@rigionitsolution.com",
+    "leadIntegrations": {
+      "facebookEnabled": true,
+      "instagramEnabled": true,
+      "justdialEnabled": true,
+      "metaVerifyToken": "rigion_meta_verify",
+      "metaPageAccessToken": "",
+      "metaAppSecret": "",
+      "webhookSecret": "rigion_lead_secret_2026",
+      "defaultAssigneeId": ""
+    }
+  }
+]

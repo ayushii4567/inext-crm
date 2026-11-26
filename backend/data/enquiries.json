@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ENQ-000001",
+    "name": "Siddharth Nair",
+    "email": "siddharth@brightretail.example.com",
+    "phone": "+91-9810011223",
+    "company": "Bright Retail Co",
+    "teamSize": "11-50",
+    "planInterested": "Growth Pro",
+    "modules": [
+      "CRM",
+      "Projects",
+      "Invoicing"
+    ],
+    "message": "Interested in full digital marketing retainer and Shopify migration.",
+    "status": "new",
+    "adminNotes": "",
+    "createdAt": "2026-11-24T16:20:00.000Z",
+    "updatedAt": "2026-11-24T16:20:00.000Z"
+  },
+  {
+    "id": "ENQ-000002",
+    "name": "Pooja Deshmukh",
+    "email": "pooja@urbanspaces.example.com",
+    "phone": "+91-9820022334",
+    "company": "Urban Spaces Interiors",
+    "teamSize": "1-10",
+    "planInterested": "Starter",
+    "modules": [
+      "Web Development",
+      "SEO"
+    ],
+    "message": "Looking for a portfolio website redesign.",
+    "status": "contacted",
+    "adminNotes": "Scheduled discovery call for Friday.",
+    "createdAt": "2026-11-23T12:10:00.000Z",
+    "updatedAt": "2026-11-24T09:15:00.000Z"
+  }
+]

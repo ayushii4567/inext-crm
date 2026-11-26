@@ -1,0 +1,93 @@
+[
+  {
+    "id": "DEPT-000001",
+    "name": "Business Development",
+    "description": "Business Development department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000002",
+    "name": "Sales",
+    "description": "Sales department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000003",
+    "name": "SEO",
+    "description": "SEO department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000004",
+    "name": "Social Media",
+    "description": "Social Media department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000005",
+    "name": "Performance Marketing",
+    "description": "Performance Marketing department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000006",
+    "name": "Graphic Design",
+    "description": "Graphic Design department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000007",
+    "name": "Video",
+    "description": "Video department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000008",
+    "name": "Web Development",
+    "description": "Web Development department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000009",
+    "name": "Shopify",
+    "description": "Shopify department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000010",
+    "name": "Custom Development",
+    "description": "Custom Development department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000011",
+    "name": "Operations",
+    "description": "Operations department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000012",
+    "name": "Finance",
+    "description": "Finance department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  },
+  {
+    "id": "DEPT-000013",
+    "name": "Management",
+    "description": "Management department",
+    "createdAt": "2026-01-01T09:00:00.000Z",
+    "updatedAt": "2026-01-01T09:00:00.000Z"
+  }
+]

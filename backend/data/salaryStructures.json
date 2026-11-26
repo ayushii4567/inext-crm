@@ -1,0 +1,65 @@
+[
+  {
+    "id": "SAL-000001",
+    "employeeId": "EMP-000002",
+    "basic": 42500,
+    "hra": 21250,
+    "allowances": 21250,
+    "deductions": 0,
+    "pf": 1800,
+    "tax": 3500,
+    "grossSalary": 85000,
+    "totalDeductions": 5300,
+    "netSalary": 79700,
+    "paymentMode": "Bank Transfer",
+    "bankDetails": {
+      "bankName": "HDFC Bank",
+      "accountNumber": "XXXX1234",
+      "ifsc": "HDFC0001234"
+    },
+    "createdAt": "2026-01-15T10:00:00.000Z",
+    "updatedAt": "2026-10-01T10:00:00.000Z"
+  },
+  {
+    "id": "SAL-000002",
+    "employeeId": "EMP-000006",
+    "basic": 40000,
+    "hra": 20000,
+    "allowances": 20000,
+    "deductions": 0,
+    "pf": 1800,
+    "tax": 2500,
+    "grossSalary": 80000,
+    "totalDeductions": 4300,
+    "netSalary": 75700,
+    "paymentMode": "Bank Transfer",
+    "bankDetails": {
+      "bankName": "ICICI Bank",
+      "accountNumber": "XXXX5678",
+      "ifsc": "ICIC0005678"
+    },
+    "createdAt": "2026-03-01T10:00:00.000Z",
+    "updatedAt": "2026-10-01T10:00:00.000Z"
+  },
+  {
+    "id": "SAL-000003",
+    "employeeId": "EMP-000007",
+    "basic": 30000,
+    "hra": 15000,
+    "allowances": 15000,
+    "deductions": 0,
+    "pf": 1800,
+    "tax": 1200,
+    "grossSalary": 60000,
+    "totalDeductions": 3000,
+    "netSalary": 57000,
+    "paymentMode": "Bank Transfer",
+    "bankDetails": {
+      "bankName": "SBI",
+      "accountNumber": "XXXX9012",
+      "ifsc": "SBIN0009012"
+    },
+    "createdAt": "2026-03-10T10:00:00.000Z",
+    "updatedAt": "2026-10-01T10:00:00.000Z"
+  }
+]

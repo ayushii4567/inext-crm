@@ -1,0 +1,26 @@
+[
+  {
+    "id": "REACT-000001",
+    "messageId": "MSG-000001",
+    "employeeId": "EMP-000002",
+    "reaction": "👍",
+    "createdAt": "2026-11-23T09:35:00.000Z",
+    "updatedAt": "2026-11-23T09:35:00.000Z"
+  },
+  {
+    "id": "REACT-000002",
+    "messageId": "MSG-000003",
+    "employeeId": "EMP-000002",
+    "reaction": "🚀",
+    "createdAt": "2026-11-25T10:12:00.000Z",
+    "updatedAt": "2026-11-25T10:12:00.000Z"
+  },
+  {
+    "messageId": "MSG-000001",
+    "employeeId": "EMP-000001",
+    "reaction": "👍",
+    "id": "REACT-000004",
+    "createdAt": "2026-11-25T13:47:31.691Z",
+    "updatedAt": "2026-11-25T13:47:31.691Z"
+  }
+]

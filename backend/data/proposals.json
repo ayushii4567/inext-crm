@@ -1,0 +1,62 @@
+[
+  {
+    "id": "PROP-000001",
+    "leadId": "LEAD-000001",
+    "title": "Fleet Tracking Web Portal & Technical SEO",
+    "services": [
+      "Custom Development",
+      "SEO"
+    ],
+    "items": [
+      {
+        "name": "Custom React + Node Portal",
+        "quantity": 1,
+        "rate": 180000
+      },
+      {
+        "name": "Technical SEO Audit & Setup",
+        "quantity": 1,
+        "rate": 70000
+      }
+    ],
+    "totalValue": 250000,
+    "validUntil": "2026-12-15",
+    "notes": "50% advance, 50% on UAT sign-off.",
+    "status": "sent",
+    "createdBy": "USR-000003",
+    "createdByName": "Priya Singh",
+    "versionHistory": [],
+    "createdAt": "2026-11-24T13:30:00.000Z",
+    "updatedAt": "2026-11-24T14:00:00.000Z"
+  },
+  {
+    "id": "PROP-000002",
+    "leadId": "LEAD-000002",
+    "title": "Local SEO & Meta Lead Generation Package",
+    "services": [
+      "SEO",
+      "Performance Marketing"
+    ],
+    "items": [
+      {
+        "name": "Google Business & Local SEO",
+        "quantity": 1,
+        "rate": 45000
+      },
+      {
+        "name": "Meta Ads Management (3 Months)",
+        "quantity": 1,
+        "rate": 50000
+      }
+    ],
+    "totalValue": 95000,
+    "validUntil": "2026-12-10",
+    "notes": "Ad spend billed directly to client card.",
+    "status": "draft",
+    "createdBy": "USR-000003",
+    "createdByName": "Priya Singh",
+    "versionHistory": [],
+    "createdAt": "2026-11-23T17:00:00.000Z",
+    "updatedAt": "2026-11-23T17:00:00.000Z"
+  }
+]
